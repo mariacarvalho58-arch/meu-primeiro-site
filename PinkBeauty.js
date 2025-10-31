@@ -1,4 +1,4 @@
-ocument.getElementById('formCadastro').addEventListener('submit', function(e) {
+document.getElementById('formCadastro').addEventListener('submit', function(e) {
   e.preventDefault();
 
   const nome = document.getElementById('nome').value;
